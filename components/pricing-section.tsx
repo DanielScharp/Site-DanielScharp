@@ -158,7 +158,7 @@ export function PricingSection() {
                     )}
 
                     <button
-                      className={`w-full py-3 px-6 rounded-full font-medium transition-colors duration-300 ${
+                      className={`w-full py-3 px-6 rounded-full font-medium transition-colors duration-300 cursor-pointer ${
                         pkg.popular
                           ? "bg-neutral-900 text-white hover:bg-neutral-800"
                           : "bg-neutral-100 text-neutral-900 hover:bg-neutral-200"
@@ -239,18 +239,6 @@ export function PricingSection() {
           </Reveal>
         </div>
 
-        <Reveal delay={0.4}>
-          <div className="text-center mt-16 p-8 bg-white rounded-2xl border border-neutral-200">
-            <h3 className="text-xl font-medium text-neutral-900 mb-4">Precisa de algo personalizado?</h3>
-            <p className="text-neutral-600 mb-6">
-              Cada projeto é único. Entre em contato para um orçamento personalizado baseado nas suas necessidades
-              específicas.
-            </p>
-            <button className="inline-flex items-center px-8 py-3 bg-neutral-900 text-white rounded-full hover:bg-neutral-800 transition-colors duration-300">
-              Solicitar Orçamento
-            </button>
-          </div>
-        </Reveal>
       </div>
     </section>
   )

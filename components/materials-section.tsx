@@ -12,7 +12,7 @@ const skillCategories = [
     name: "Frontend",
     description:
       "Interfaces modernas e responsivas com React, focando em performance, acessibilidade e experiencias fluidas para o usuario.",
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "HTML/CSS"],
+    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "HTML5 / CSS3", "ASP.NET MVC", "Bootstrap", "jQuery", "Redux / Zustand", "Styled Components", "Design Responsivo"],
     backgroundImage: "/skills-frontend.jpg",
   },
   {
@@ -20,7 +20,7 @@ const skillCategories = [
     name: "Backend",
     description:
       "APIs robustas e sistemas escalaveis com .NET, arquitetura limpa, bancos relacionais e integracao continua em ambientes reais.",
-    skills: [".NET / C#", "SQL Server", "PostgreSQL", "REST APIs", "Entity Framework", "Docker"],
+    skills: ["C#", ".NET", ".NET Core", "SQL Server", "MySQL", "REST APIs", "Entity Framework", "Docker", "SOLID", "Node.Js"],
     backgroundImage: "/skills-backend.jpg",
   },
   {
@@ -28,7 +28,7 @@ const skillCategories = [
     name: "Tools & Others",
     description:
       "Ferramentas essenciais para um fluxo de trabalho eficiente, desde versionamento ate deploy e monitoramento de aplicacoes.",
-    skills: ["Git", "Azure DevOps", "Figma", "Vercel", "Jira", "Postman"],
+    skills: ["Git", "Azure DevOps", "Figma", "Linux", "Postman"],
     backgroundImage: "/skills-tools.jpg",
   },
 ]
@@ -142,7 +142,7 @@ export function MaterialsSection() {
                 <motion.button
                   key={skill.id}
                   className={cn(
-                    "px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 backdrop-blur-md border",
+                    "px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 backdrop-blur-md border cursor-pointer",
                     activeSkill === skill.id
                       ? "bg-white text-neutral-900 border-white"
                       : "bg-white/10 text-white border-white/20 hover:bg-white/20 hover:border-white/40",

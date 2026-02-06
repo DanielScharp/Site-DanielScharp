@@ -18,8 +18,7 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
   if (!project) return null
 
   // Mock additional images for the gallery
-  const projectImages = [project.image, "/desktop-project-view.png", "/mobile-project-screenshot.png"]
-
+  const projectImages = [...project.imagesProjects]
   const nextImage = () => {
     setCurrentImageIndex((prev) => (prev + 1) % projectImages.length)
   }
@@ -70,13 +69,13 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
                     {projectImages.length > 1 && (
                       <>
                         <button
-                          className="absolute left-2 sm:left-4 top-1/2 transform -translate-y-1/2 bg-white/80 backdrop-blur-sm p-1.5 sm:p-2 rounded-full hover:bg-white transition-all duration-200"
+                          className="absolute left-2 sm:left-4 top-1/2 transform -translate-y-1/2 bg-white/80 backdrop-blur-sm p-1.5 sm:p-2 rounded-full hover:bg-white transition-all duration-200 cursor-pointer"
                           onClick={prevImage}
                         >
                           <ChevronLeft size={16} className="sm:w-5 sm:h-5" />
                         </button>
                         <button
-                          className="absolute right-2 sm:right-4 top-1/2 transform -translate-y-1/2 bg-white/80 backdrop-blur-sm p-1.5 sm:p-2 rounded-full hover:bg-white transition-all duration-200"
+                          className="absolute right-2 sm:right-4 top-1/2 transform -translate-y-1/2 bg-white/80 backdrop-blur-sm p-1.5 sm:p-2 rounded-full hover:bg-white transition-all duration-200 cursor-pointer"
                           onClick={nextImage}
                         >
                           <ChevronRight size={16} className="sm:w-5 sm:h-5" />

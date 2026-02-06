@@ -16,6 +16,7 @@ const projects = [
     github: "https://github.com/username/portfolio",
     live: "https://portfolio-demo.vercel.app",
     category: "Frontend",
+    imagesProjects: ["/nonna/1.jpg","/nonna/2.jpg","/nonna/3.jpg"],
   },
   {
     id: "ecommerce-platform",
@@ -26,6 +27,7 @@ const projects = [
     github: "https://github.com/username/ecommerce",
     live: "https://ecommerce-demo.vercel.app",
     category: "Full Stack",
+    imagesProjects: ["/nonna/1.jpg","/nonna/2.jpg","/nonna/3.jpg"],
   },
   {
     id: "task-manager",
@@ -36,6 +38,7 @@ const projects = [
     github: "https://github.com/username/task-manager",
     live: "https://tasks-demo.vercel.app",
     category: "Frontend",
+    imagesProjects: ["/nonna/1.jpg","/nonna/2.jpg","/nonna/3.jpg"],
   },
   {
     id: "api-dashboard",
@@ -46,6 +49,7 @@ const projects = [
     github: "https://github.com/username/analytics",
     live: "https://analytics-demo.vercel.app",
     category: "Full Stack",
+    imagesProjects: ["/nonna/1.jpg","/nonna/2.jpg","/nonna/3.jpg"],
   },
   {
     id: "mobile-app",
@@ -56,6 +60,7 @@ const projects = [
     github: "https://github.com/username/delivery-app",
     live: "https://expo.dev/@username/delivery",
     category: "Mobile",
+    imagesProjects: ["/nonna/1.jpg","/nonna/2.jpg","/nonna/3.jpg"],
   },
   {
     id: "blog-platform",
@@ -66,6 +71,18 @@ const projects = [
     github: "https://github.com/username/blog-platform",
     live: "https://blog-demo.vercel.app",
     category: "Full Stack",
+    imagesProjects: ["/nonna/1.jpg","/nonna/2.jpg","/nonna/3.jpg"],
+  },
+  {
+    id: "blog-platform",
+    title: "Benvenuti alla Nonna Maria",
+    description: "Site para restaurante italiano com menu interativo e reservas online",
+    image: "/nonna/capa.jpg",
+    tech: ["Next.js", "TypeScript"],
+    github: "https://github.com/username/blog-platform",
+    live: "https://lightcoral-zebra-204976.hostingersite.com/",
+    category: "Web Site",
+    imagesProjects: ["/nonna/1.jpg","/nonna/2.jpg","/nonna/3.jpg"],
   },
 ]
 

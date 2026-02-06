@@ -59,7 +59,7 @@ export function NewsletterSection() {
                         setEmail(e.target.value)
                         setIsValid(true)
                       }}
-                      placeholder="Enter your email address"
+                      placeholder="Digite seu endereço de e-mail"
                       className={`w-full pl-12 pr-4 py-4 bg-white/60 backdrop-blur-sm border rounded-full text-neutral-900 placeholder-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-transparent transition-all duration-200 ${
                         !isValid ? "border-red-300 focus:ring-red-500" : "border-neutral-200"
                       }`}
@@ -73,13 +73,13 @@ export function NewsletterSection() {
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.2 }}
                     >
-                      Please enter a valid email address
+                      Por favor, insira um endereço de e-mail válido
                     </motion.p>
                   )}
 
                   <motion.button
                     type="submit"
-                    className="w-full bg-neutral-900 text-white py-4 rounded-full font-medium hover:bg-neutral-800 transition-all duration-200"
+                    className="w-full bg-neutral-900 text-white py-4 rounded-full font-medium hover:bg-neutral-800 transition-all duration-200 cursor-pointer"
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                   >

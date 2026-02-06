@@ -23,9 +23,9 @@ export function Header() {
         "backdrop-blur-md border-b border-white/[0.02]",
         isScrolled ? "bg-white/[0.02]" : "bg-white/[0.02]",
       )}
-      initial={{ y: -100 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.6, ease: [0.21, 0.47, 0.32, 0.98] }}
+      initial={{ y: -100, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], opacity: { duration: 0.8, delay: 0.1 }, }}
     >
       <div className="container-custom">
         <div className="flex items-center justify-center h-12 lg:h-16 relative">
